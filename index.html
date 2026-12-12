@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- nothing is loaded from other sites -->
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta name="robots" content="noindex">
+    <title>トラックボール設定</title>
+    <link rel="stylesheet" href="style.css?v=8e2965990b">
+    <script type="module" src="js/app.js?v=8e2965990b"></script>
+</head>
+<body class="shell">
+    <header class="topbar">
+        <div class="brand">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-text">
+                <span class="brand-name">トラックボール設定</span>
+                <span id="brand-sub" class="brand-sub">未接続</span>
+            </span>
+        </div>
+        <nav id="tabs" class="tabs" aria-label="ページ" hidden></nav>
+        <div class="topbar-actions">
+            <div id="save-state" class="save-state" aria-live="polite"></div>
+            <button id="revert" class="btn ghost" type="button" hidden>元に戻す</button>
+            <button id="save" class="btn primary" type="button" hidden>保存</button>
+        </div>
+    </header>
+    <main id="app"></main>
+    <div id="toasts" class="toasts" aria-live="polite"></div>
+</body>
+</html>
